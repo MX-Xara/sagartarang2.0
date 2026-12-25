@@ -1,0 +1,33 @@
+{
+  "name": "sagar-taranga",
+  "version": "1.0.0",
+  "description": "Sagar Tarang Resort Website",
+  "main": "about-2.js",
+  "scripts": {
+    "build": "python3 -m venv .venv && .venv/bin/python -m pip install --disable-pip-version-check --no-cache-dir -r requirements-build.txt && .venv/bin/python scripts/build_assets.py",
+    "optimize:media": "python3 scripts/optimize_media.py",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Imran-Shaikh1/sagartarang.git"
+  },
+  "keywords": [
+    "sagar-tarang",
+    "resort",
+    "hotel",
+    "website"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Imran-Shaikh1/sagartarang/issues"
+  },
+  "homepage": "https://github.com/Imran-Shaikh1/sagartarang#readme",
+  "dependencies": {
+    "dotenv": "^18.0.9",
+    "nodemailer": "^10.3.1"
+  }
+}

@@ -47,7 +47,7 @@ def main() -> None:
     results = build_group(CSS_FILES, cssmin) + build_group(JS_FILES, jsmin)
     output = ROOT / "dist"
     output.mkdir(exist_ok=True)
-        for page in ROOT.glob("*.html"):
+    for page in ROOT.glob("*.html"):
         copy2(page, output / page.name)
     for name, _, _ in results:
         copy2(ROOT / name, output / name)

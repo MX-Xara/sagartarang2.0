@@ -105,8 +105,8 @@ function sendJson(res, statusCode, payload) {
 // 1. PAYMENT VERIFICATION (Razorpay API)
 // ==============================================================================
 async function verifyRazorpayPayment(paymentId, expectedAmount) {
-  const keyId = process.env.RAZORPAY_KEY_ID || 'rzp_test_T2KlsbDebXkyv9';
-  const keySecret = process.env.RAZORPAY_KEY_SECRET || 'wvgufxtP1X0ryDQOsbi9pVX2';
+  const keyId = process.env.RAZORPAY_KEY_ID ;
+  const keySecret = process.env.RAZORPAY_KEY_SECRET ;
 
   if (!keyId || !keySecret) {
     console.warn('[Razorpay] Keys not configured, verifying paymentId structure.');

@@ -1,0 +1,32 @@
+# SMTP_HOST=smtp.gmail.com
+# SMTP_PORT=465
+# SMTP_SECURE=true
+# SMTP_USER=sagartarangofficial@gmail.com
+# SMTP_PASS=kooz cevv icra zbqt
+# EMAIL_FROM="Sagar Tarang Beach Resort <sagartarangofficial@gmail.com>"
+# ADMIN_EMAIL=sagartarangofficial@gmail.com
+
+
+
+
+# SMTP_HOST=smtp.gmail.com
+# SMTP_PORT=465
+# SMTP_SECURE=true
+# SMTP_USER=imranshaikh92327@gmail.com
+# SMTP_PASS=xkmoxzlobelrfwhv
+# EMAIL_FROM="Sagar Tarang Beach Resort <imranshaikh92327@gmail.com>"
+# ADMIN_EMAIL=imranshaikh92327@gmail.com
+
+
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=465
+SMTP_SECURE=true
+SMTP_USER=imranshaikh93237@gmail.com
+SMTP_PASS=xkmoxzlobelrfwhv
+EMAIL_FROM="Sagar Tarang Beach Resort <imranshaikh93237@gmail.com>"
+ADMIN_EMAIL=imranshaikh93237@gmail.com
+
+
+Key Type	Value
+Test Key ID	rzp_test_T2KlsbDebXkyv9
+Test Key Secret	wvgufxtP1X0ryDQOsbi9pVX2

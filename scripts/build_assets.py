@@ -47,8 +47,11 @@ def main() -> None:
     results = build_group(CSS_FILES, cssmin) + build_group(JS_FILES, jsmin)
     output = ROOT / "dist"
     output.mkdir(exist_ok=True)
-    copy2(ROOT / "events.min.css", output / "events.min.css")
-    for name in ("inquiry.html", "inquiry.css", "inquiry.js"):
+        for page in ROOT.glob("*.html"):
+        copy2(page, output / page.name)
+    for name, _, _ in results:
+        copy2(ROOT / name, output / name)
+    for name in ("inquiry.css", "inquiry.js"):
         copy2(ROOT / name, output / name)
     for name, before, after in results:
         saved = before - after

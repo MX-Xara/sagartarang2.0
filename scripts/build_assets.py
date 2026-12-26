@@ -53,6 +53,11 @@ def main() -> None:
         copy2(ROOT / name, output / name)
     for name in ("inquiry.css", "inquiry.js"):
         copy2(ROOT / name, output / name)
+    for folder in ("assets", "fonts"):
+        for old in (output / folder).rglob("*"):
+            new = ROOT / old.relative_to(output)
+            if old.is_file() and new.is_file():
+                copy2(new, old)
     for name, before, after in results:
         saved = before - after
         percent = (saved / before * 100) if before else 0
